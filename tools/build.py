@@ -518,7 +518,7 @@ def build():
     <li><span class="label">LinkedIn</span> <a href="{LI}" target="_blank" rel="noopener">linkedin.com/in/paulorlandre</a></li>
     <li><span class="label">Calendar</span> <a href="{CAL}" target="_blank" rel="noopener" data-source="contact">Book a 30-minute call</a></li>
   </ul>
-  <p class="muted">Based in Berlin. Working across Europe, in person or over video.</p>
+  <p class="muted">Based in Berlin. Working across Europe and the US, in person or over video.</p>
 </div>""")
 
 if __name__ == "__main__":
