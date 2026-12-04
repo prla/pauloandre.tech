@@ -129,3 +129,10 @@ footer { flex-shrink: 0; border-top: 1px solid var(--rule); padding-top: 28px; p
 /* Long headlines: smaller size, wider line, second sentence on its own line in the soft tone */
 .wrap.narrow > h1.h1-long { max-width: 30ch; font-size: clamp(26px, 3vw, 36px); line-height: 1.2; }
 .h1-long .h1-second { display: block; color: var(--ink-soft); margin-top: 0.25em; }
+
+/* Testimonials page: pull quote, then the full note */
+.testimonials-page figure.testimonial { margin: 40px 0; }
+.testimonials-page .testimonial blockquote p { font-size: 20px; line-height: 1.5; font-weight: 500; }
+.testimonials-page .testimonial-note p { color: var(--ink-soft); font-size: 17px; margin-bottom: 12px; }
+.testimonials-page figcaption { margin-top: 12px; }
+.hero .eyebrow { margin-bottom: 14px !important; }
