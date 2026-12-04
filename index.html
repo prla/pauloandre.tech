@@ -4,19 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
-<title>Paulo André · Coach and advisor to CTOs and VPs of Engineering · Berlin</title>
-<meta name="description" content="I coach and advise CTOs, VPs of Engineering and founders through the problems that don't have playbooks. Based in Berlin. Also interim or fractional CTO or VP of Engineering.">
-<link rel="canonical" href="https://pauloandre.tech">
-<meta property="og:title" content="Paulo André">
-<meta property="og:description" content="I coach and advise CTOs, VPs of Engineering and founders through the problems that don't have playbooks. Based in Berlin. Also interim or fractional CTO or VP of Engineering.">
+<title>Paulo André · Independent technology executive · Berlin</title>
+<meta name="description" content="When product and engineering aren’t delivering what the business needs. Interim and fractional technology leadership, and executive coaching.">
+<link rel="canonical" href="https://pauloandre.tech/">
+<meta property="og:title" content="Paulo André · Independent technology executive · Berlin">
+<meta property="og:description" content="When product and engineering aren’t delivering what the business needs. Interim and fractional technology leadership, and executive coaching.">
 <meta property="og:image" content="https://pauloandre.tech/images/paulo.jpg">
-<meta property="og:url" content="https://pauloandre.tech">
+<meta property="og:url" content="https://pauloandre.tech/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Paulo André">
-<meta name="twitter:description" content="I coach and advise CTOs, VPs of Engineering and founders through the problems that don't have playbooks. Based in Berlin. Also interim or fractional CTO or VP of Engineering.">
-<meta name="twitter:image" content="https://pauloandre.tech/images/paulo.jpg">
-<meta name="theme-color" content="#FFFFFF" id="theme-color-meta">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -24,28 +20,14 @@
   "name": "Paulo André",
   "url": "https://pauloandre.tech",
   "image": "https://pauloandre.tech/images/paulo.jpg",
-  "jobTitle": "Coach and advisor to CTOs and VPs of Engineering; interim CTO / VP Engineering",
-  "description": "I coach and advise CTOs, VPs of Engineering and founders through the problems that don't have playbooks. Based in Berlin. Also interim or fractional CTO or VP of Engineering.",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Berlin",
-    "addressCountry": "DE"
-  },
-  "knowsAbout": [
-    "Executive coaching for CTOs",
-    "Coaching for VPs of Engineering",
-    "Engineering leadership",
-    "Engineering management",
-    "Organizational design",
-    "Interim CTO",
-    "Interim VP of Engineering"
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/in/paulorlandre/",
-    "https://hagakure.substack.com/"
-  ]
+  "jobTitle": "Interim and fractional CTO / VP Engineering; executive coach",
+  "description": "Independent technology executive and executive coach based in Berlin. Interim and fractional CTO / VP Engineering when product and engineering aren't delivering what the business needs.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" },
+  "knowsAbout": ["Interim CTO", "Fractional CTO", "Interim VP of Engineering", "Engineering leadership", "Product and engineering organizations", "Executive coaching for technology leaders"],
+  "sameAs": ["https://www.linkedin.com/in/paulorlandre/", "https://hagakure.substack.com/"]
 }
 </script>
+<meta name="theme-color" content="#FFFFFF" id="theme-color-meta">
 <script>
   (function () {
     try {
@@ -61,443 +43,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,600;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #FFFFFF;
-  --ink: #1A1A1A;
-  --ink-soft: #5C5C5C;
-  --rule: #E5E5E2;
-  --blue: #5384C1;
-  --copper: #A37F60;
-  --portrait-bg: #ECECE9;
-  --mode-rule: #1A1A1A;
-  --gutter: clamp(22px, 5vw, 56px);
-  --measure: 42rem; /* ~672px editorial line length */
-}
-
-[data-theme="dark"] {
-  --bg: #0F141A;
-  --ink: #FFFFFF;
-  --ink-soft: #9AA5B1;
-  --rule: #1A212A;
-  --blue: #8FB1D8;
-  --copper: #A9C7E8;
-  --portrait-bg: #161D26;
-  --mode-rule: #5B6878;
-}
-
-html { color-scheme: light dark; scroll-behavior: smooth; }
-[data-theme="light"] { color-scheme: light; }
-[data-theme="dark"] { color-scheme: dark; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-}
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  background: var(--bg);
-  color: var(--ink);
-  font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif;
-  font-size: 18px;
-  line-height: 1.6;
-  font-feature-settings: "kern", "liga";
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  min-height: 100vh;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  overflow-x: hidden;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-a { color: var(--blue); text-decoration: none; }
-a:hover { text-decoration: underline; }
-
-.wrap { width: 100%; max-width: 75rem; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
-
-/* ---- HEADER ---- */
-.site-header { padding-top: clamp(20px, 3vh, 32px); padding-bottom: clamp(20px, 3vh, 32px); }
-.top-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-.wordmark {
-  font-weight: 600;
-  font-size: 17px;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  white-space: nowrap;
-}
-.top-bar-right { display: flex; align-items: center; gap: clamp(16px, 3vw, 30px); }
-.top-nav { display: flex; align-items: center; gap: clamp(16px, 3vw, 30px); }
-.top-nav a {
-  color: var(--ink-soft);
-  font-size: 14px;
-  white-space: nowrap;
-  transition: color 0.15s ease;
-}
-.top-nav a:hover { color: var(--ink); text-decoration: none; }
-.top-nav a.nav-cta {
-  color: var(--ink);
-  font-weight: 500;
-  padding-bottom: 2px;
-  border-bottom: 1px solid var(--ink);
-}
-.top-nav a.nav-cta:hover { opacity: 0.6; text-decoration: none; }
-
-/* Theme toggle */
-.theme-toggle {
-  background: transparent;
-  border: none;
-  padding: 6px;
-  margin: -6px -6px -6px 0;
-  color: var(--ink-soft);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 4px;
-  transition: color 0.15s ease;
-}
-.theme-toggle:hover { color: var(--ink); }
-.theme-toggle:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
-.theme-toggle svg { width: 16px; height: 16px; display: block; }
-.theme-toggle .icon-sun { display: none; }
-.theme-toggle .icon-moon { display: block; }
-[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
-[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-
-/* ---- HERO ---- */
-main { flex: 1 0 auto; }
-.hero { padding-top: clamp(48px, 9vh, 104px); padding-bottom: clamp(56px, 11vh, 128px); }
-.hero-cols {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(240px, 28vw, 320px);
-  gap: clamp(40px, 6vw, 80px);
-  align-items: start;
-  margin-top: clamp(40px, 6vh, 64px);
-}
-.hero-body { max-width: var(--measure); }
-
-.hero h1 {
-  font-family: 'Google Sans Code', 'Instrument Sans', monospace;
-  font-weight: 600;
-  font-size: clamp(33px, 5vw, 58px);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  max-width: 24ch;
-  text-wrap: balance;
-}
-/* Mobile-only line break before the closing clause (see media query) */
-.hero h1 .h1-break { display: none; }
-
-.hero p { margin-bottom: 22px; }
-.hero p.lead-in {
-  font-size: clamp(18px, 1.7vw, 21px);
-  line-height: 1.55;
-  color: var(--ink);
-}
-.hero p.situation,
-.hero p.credential { color: var(--ink-soft); }
-.hero p.emphasis {
-  font-weight: 500;
-  color: var(--ink);
-  font-size: clamp(18px, 1.7vw, 21px);
-  line-height: 1.5;
-  margin-top: 32px;
-  margin-bottom: 36px;
-}
-
-.cta {
-  display: inline-block;
-  color: var(--ink);
-  font-size: clamp(17px, 1.5vw, 20px);
-  font-weight: 500;
-  padding-bottom: 4px;
-  border-bottom: 2px solid var(--ink);
-  transition: opacity 0.2s ease;
-}
-.cta:hover { opacity: 0.6; text-decoration: none; }
-
-.portrait {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
-  border-radius: 50%;
-  background: var(--portrait-bg);
-  object-fit: cover;
-  object-position: 50% 50%;
-}
-
-/* ---- LOGO STRIP ---- */
-.logos { margin-top: clamp(48px, 9vh, 96px); }
-.logos-label {
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--ink-soft);
-  margin-bottom: 24px;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-.logos-proof {
-  font-size: 14px;
-  color: var(--ink-soft);
-  margin-top: 24px;
-}
-.logos-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: clamp(20px, 2.6vw, 34px);
-}
-.logo {
-  height: 22px;
-  width: auto;
-  display: block;
-  filter: brightness(0) opacity(0.5);
-}
-/* Per-logo optical balancing: match cap-heights (icon+wordmark marks read
-   smaller) and nudge to a shared optical centerline (descenders/padding
-   inside each viewBox otherwise throw off box-centering). */
-.logo[alt="Spotify"] { height: 25px; }
-.logo[alt="Hotjar"] { height: 25px; transform: translateY(-1.5px); }
-.logo[alt="Enigma"] { height: 23px; transform: translateY(2px); }
-.logo[alt="Adverity"] { height: 22px; }
-.logo[alt="Adobe"] { height: 22px; }
-.logo[alt="Todoist"] { height: 22px; }
-[data-theme="dark"] .logo { filter: brightness(0) invert(1) opacity(0.55); }
-
-/* ---- THREE WAYS TO WORK TOGETHER ---- */
-.ways {
-  padding-top: clamp(56px, 10vh, 96px);
-  padding-bottom: clamp(32px, 6vh, 64px);
-  border-top: 1px solid var(--rule);
-}
-.ways > .wrap > h2,
-.testimonials > .wrap > h2,
-.writing > .wrap > h2 {
-  max-width: var(--measure);
-  font-family: 'Google Sans Code', 'Instrument Sans', monospace;
-  font-weight: 600;
-  font-size: clamp(26px, 3.4vw, 36px);
-  line-height: 1.15;
-  letter-spacing: -0.035em;
-  margin-bottom: clamp(28px, 5vh, 48px);
-}
-.modes {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 48px;
-  padding-top: clamp(28px, 5vh, 44px);
-  padding-bottom: clamp(28px, 5vh, 44px);
-}
-.mode {
-  display: flex;
-  flex-direction: column;
-  border-top: 1px solid var(--mode-rule);
-  padding-top: 22px;
-  scroll-margin-top: 24px;
-}
-.mode-number {
-  display: block;
-  font-size: 13px;
-  letter-spacing: 0.06em;
-  color: var(--ink-soft);
-  margin-bottom: 10px;
-}
-.mode h3 {
-  font-family: 'Google Sans Code', 'Instrument Sans', monospace;
-  font-weight: 600;
-  font-size: 24px;
-  line-height: 1.25;
-  letter-spacing: -0.03em;
-  text-wrap: balance;
-  margin-bottom: 18px;
-}
-.mode p {
-  font-size: 16px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-  margin-bottom: 14px;
-}
-.mode .read-link { margin-top: auto; padding-top: 10px; align-self: flex-start; }
-
-/* ---- TESTIMONIALS ---- */
-.testimonials {
-  padding-top: clamp(56px, 10vh, 96px);
-  padding-bottom: clamp(32px, 6vh, 64px);
-  border-top: 1px solid var(--rule);
-}
-.carousel {
-  padding-top: clamp(28px, 5vh, 56px);
-  padding-bottom: clamp(28px, 5vh, 44px);
-}
-/* extra room on the left so the hanging opening quote isn't clipped */
-.carousel-viewport { overflow: hidden; margin-left: -16px; padding-left: 16px; touch-action: pan-y; }
-.carousel-track { display: flex; gap: 44px; will-change: transform; }
-.carousel-track.is-animating { transition: transform 0.6s cubic-bezier(0.22, 0.61, 0.36, 1); }
-.carousel-card {
-  flex: 0 0 min(760px, 85%);
-  opacity: 0.3;
-  transition: opacity 0.6s ease;
-  cursor: pointer;
-}
-.carousel-card.is-active { opacity: 1; cursor: auto; }
-/* clicks on a faded card land on the card itself (which advances), not on its contents */
-.carousel-card:not(.is-active) * { pointer-events: none; }
-.carousel-nav { display: flex; gap: 12px; margin-top: 32px; }
-.carousel-arrow {
-  font: inherit;
-  font-size: 18px;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: none;
-  color: var(--ink);
-  border: 1px solid var(--mode-rule);
-  cursor: pointer;
-}
-.carousel-arrow:hover { border-color: var(--ink); }
-.carousel-arrow:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) {
-  .carousel-track.is-animating, .carousel-card { transition: none; }
-}
-.testimonial { margin: 0; }
-.testimonial blockquote p {
-  font-size: clamp(22px, 2.6vw, 28px);
-  line-height: 1.45;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  text-wrap: pretty;
-  text-indent: -0.4em; /* hang the opening quote into the margin */
-}
-.testimonial blockquote p::before { content: open-quote; }
-.testimonial blockquote p::after { content: close-quote; }
-.testimonial blockquote { quotes: "\201C" "\201D"; }
-.testimonial-note p {
-  margin-top: 16px;
-  font-size: 16px;
-  line-height: 1.8;
-  color: var(--ink-soft);
-}
-.testimonial .more,
-.testimonial .less {
-  font: inherit;
-  color: inherit;
-  background: none;
-  border: 0;
-  padding: 0;
-  cursor: pointer;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-.testimonial .more:hover,
-.testimonial .less:hover { color: var(--ink); }
-.testimonial .more:focus-visible,
-.testimonial .less:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
-.testimonial figcaption {
-  margin-top: 16px;
-  font-size: 16px;
-  color: var(--ink-soft);
-}
-.testimonial figcaption strong { color: var(--ink); font-weight: 500; }
-
-/* ---- WRITING LINE ---- */
-.writing {
-  padding-top: clamp(56px, 10vh, 96px);
-  padding-bottom: clamp(28px, 5vh, 44px);
-  border-top: 1px solid var(--rule);
-}
-.writing p {
-  max-width: var(--measure);
-  font-size: clamp(16px, 1.4vw, 18px);
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-.writing > .wrap > h2 + p { margin-top: clamp(28px, 5vh, 44px); }
-.writing strong { color: var(--ink); font-weight: 500; }
-.read-link {
-  display: inline-block;
-  margin-top: 14px;
-  color: var(--ink);
-  font-weight: 500;
-  padding-bottom: 2px;
-  border-bottom: 1px solid var(--rule);
-}
-.read-link:hover { border-color: var(--ink); text-decoration: none; }
-
-/* ---- FOOTER ---- */
-footer {
-  flex-shrink: 0;
-  border-top: 1px solid var(--rule);
-  padding-top: 28px;
-  padding-bottom: 28px;
-  margin-top: clamp(40px, 8vh, 96px);
-}
-.footer-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  font-size: 13px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-}
-.footer-links { display: flex; gap: 20px; }
-.footer-links a {
-  color: var(--ink-soft);
-  font-size: 13px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-.footer-links a:hover { color: var(--ink); }
-
-/* ---- RESPONSIVE ---- */
-@media (max-width: 860px) {
-  .modes { grid-template-columns: 1fr; gap: 40px; }
-  .mode { border-top: none; padding-top: 0; }
-}
-@media (max-width: 720px) {
-  .hero-cols { grid-template-columns: 1fr; gap: clamp(24px, 5vw, 36px); }
-  .hero-portrait { display: none; }
-  .hero h1 {
-    font-size: clamp(23px, 6.2vw, 32px);
-    line-height: 1.25;
-    letter-spacing: -0.01em;
-    text-wrap: balance;
-  }
-  .hero h1 .h1-break { display: inline; }
-}
-
-@media (max-width: 560px) {
-  .top-bar { flex-wrap: wrap; gap: 12px 0; }
-  .top-bar-right { gap: 16px; flex-wrap: wrap; justify-content: flex-end; }
-  .top-nav { gap: 10px 16px; flex-wrap: wrap; }
-  .top-nav a { font-size: 13px; }
-  .logos-row {
-    display: grid;
-    grid-template-columns: repeat(2, auto);
-    justify-content: start;
-    gap: 26px 44px;
-  }
-}
-</style>
+<link rel="stylesheet" href="/site.css">
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Mi Ri init Vi Gi Rr Wi Ji Bi capture calculateEventProperties tn register register_once register_for_session unregister unregister_for_session an getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync un identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty nn Xi createPersonProfile setInternalOrTestUser sn Hi cn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ki debug Lr rn getPageViewId captureTraceFeedback captureTraceMetric Di".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
 posthog.init('phc_jaKpCBZc0Hfd5SuvV7ZowLeI8rGtov27RMoHoUmyZcT', {
@@ -510,147 +56,6 @@ posthog.init('phc_jaKpCBZc0Hfd5SuvV7ZowLeI8rGtov27RMoHoUmyZcT', {
 });
 
 document.addEventListener('DOMContentLoaded', function () {
-  var themeToggle = document.getElementById('theme-toggle');
-  var themeColorMeta = document.getElementById('theme-color-meta');
-  var THEME_COLORS = { light: '#FFFFFF', dark: '#0F141A' };
-
-  function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
-    if (themeColorMeta) themeColorMeta.setAttribute('content', THEME_COLORS[theme]);
-    if (themeToggle) {
-      themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
-    }
-  }
-
-  applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', function () {
-      var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-      var next = current === 'dark' ? 'light' : 'dark';
-      applyTheme(next);
-      try { localStorage.setItem('theme', next); } catch (e) {}
-      posthog.capture('theme_toggled', { theme: next });
-    });
-  }
-
-  if (window.matchMedia) {
-    var mql = window.matchMedia('(prefers-color-scheme: dark)');
-    var mqlHandler = function (e) {
-      try { if (localStorage.getItem('theme')) return; } catch (err) {}
-      applyTheme(e.matches ? 'dark' : 'light');
-    };
-    if (mql.addEventListener) mql.addEventListener('change', mqlHandler);
-    else if (mql.addListener) mql.addListener(mqlHandler);
-  }
-
-  // Testimonial "Read more" / "Show less": swap between the excerpt and the full note
-  document.querySelectorAll('.testimonial .more').forEach(function (more) {
-    var full = document.getElementById(more.getAttribute('aria-controls'));
-    var excerpt = more.closest('.testimonial-excerpt');
-    var less = full.querySelector('.less');
-    more.addEventListener('click', function () {
-      full.hidden = false;
-      excerpt.hidden = true;
-      more.setAttribute('aria-expanded', 'true');
-      less.focus();
-      posthog.capture('testimonial_expanded', { testimonial: more.dataset.testimonial });
-    });
-    less.addEventListener('click', function () {
-      full.hidden = true;
-      excerpt.hidden = false;
-      more.setAttribute('aria-expanded', 'false');
-      more.focus();
-    });
-  });
-
-  // Testimonial carousel: loops; the next card peeks at 30% and slides into focus
-  (function () {
-    var root = document.querySelector('.carousel');
-    if (!root) return;
-    var track = root.querySelector('.carousel-track');
-    var busy = false;
-    function cards() { return track.querySelectorAll('.carousel-card'); }
-    function step() { return cards()[0].offsetWidth + (parseFloat(getComputedStyle(track).columnGap) || 44); }
-    function setActive() {
-      cards().forEach(function (c, k) {
-        var on = k === 0;
-        c.classList.toggle('is-active', on);
-        if (on) c.removeAttribute('aria-hidden'); else c.setAttribute('aria-hidden', 'true');
-        c.querySelectorAll('button').forEach(function (b) { if (on) b.removeAttribute('tabindex'); else b.tabIndex = -1; });
-        if (!on) collapse(c); // a card that leaves focus goes back to its excerpt, so the section shrinks back
-      });
-    }
-    function collapse(c) {
-      var full = c.querySelector('.testimonial-full');
-      if (!full || full.hidden) return;
-      full.hidden = true;
-      c.querySelector('.testimonial-excerpt').hidden = false;
-      c.querySelector('.more').setAttribute('aria-expanded', 'false');
-    }
-    function whenDone(fn) {
-      var called = false;
-      function end() { if (called) return; called = true; track.removeEventListener('transitionend', end); fn(); }
-      track.addEventListener('transitionend', end);
-      setTimeout(end, 700); // also covers reduced motion, where no transition fires
-    }
-    function next() {
-      if (busy) return;
-      busy = true;
-      var first = cards()[0];
-      first.classList.remove('is-active');
-      cards()[1].classList.add('is-active');
-      track.classList.add('is-animating');
-      track.style.transform = 'translateX(' + (-step()) + 'px)';
-      whenDone(function () {
-        track.classList.remove('is-animating');
-        track.appendChild(first);
-        track.style.transform = 'translateX(0)';
-        setActive();
-        busy = false;
-      });
-    }
-    function prev() {
-      if (busy) return;
-      busy = true;
-      var all = cards(), last = all[all.length - 1];
-      track.insertBefore(last, all[0]);
-      track.style.transform = 'translateX(' + (-step()) + 'px)';
-      track.getBoundingClientRect(); // commit the jump before animating back
-      cards()[1].classList.remove('is-active');
-      cards()[0].classList.add('is-active');
-      track.classList.add('is-animating');
-      track.style.transform = 'translateX(0)';
-      whenDone(function () {
-        track.classList.remove('is-animating');
-        setActive();
-        busy = false;
-      });
-    }
-    // Swipe on touch screens: a mostly-horizontal swipe of 40px+ moves the carousel
-    var vp = root.querySelector('.carousel-viewport'), sx = null, sy = 0;
-    vp.addEventListener('touchstart', function (e) {
-      if (e.touches.length !== 1) { sx = null; return; }
-      sx = e.touches[0].clientX; sy = e.touches[0].clientY;
-    }, { passive: true });
-    vp.addEventListener('touchend', function (e) {
-      if (sx === null) return;
-      var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
-      sx = null;
-      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { if (dx < 0) next(); else prev(); }
-    }, { passive: true });
-    vp.addEventListener('touchcancel', function () { sx = null; }, { passive: true });
-    setActive();
-    root.querySelectorAll('.carousel-arrow').forEach(function (b) {
-      b.addEventListener('click', function () { if (b.dataset.dir === '1') next(); else prev(); });
-    });
-    track.addEventListener('click', function (e) {
-      var c = e.target.closest('.carousel-card');
-      if (c && !c.classList.contains('is-active')) next();
-    });
-  })();
-
-  // Book a call clicks
   document.querySelectorAll('a[href*="calendly.com"]').forEach(function (link) {
     link.addEventListener('click', function () {
       var src = link.dataset.source || 'unknown';
@@ -662,191 +67,134 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 </head>
 <body>
-
 <header class="site-header">
   <div class="wrap top-bar">
-    <span class="wordmark">Paulo André</span>
+    <a class="wordmark" href="/">Paulo André</a>
     <div class="top-bar-right">
-      <nav class="top-nav">
-        <a href="#work-together">Ways to work</a>
-        <a href="https://hagakure.substack.com/" target="_blank" rel="noopener">Hagakure</a>
-        <a href="https://www.linkedin.com/in/paulorlandre/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://calendly.com/paulo-andre/30min" class="nav-cta" target="_blank" rel="noopener" data-source="header">Talk to me</a>
+      <nav class="top-nav" aria-label="Main">
+        <a href="/interim">Interim &amp; Fractional</a>
+        <a href="/track-record">Track Record</a>
+        <a href="/coaching">Executive Coaching</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
       </nav>
       <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"/>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
       </button>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="wrap">
-      <h1>The hardest problems in technology leadership <br class="h1-break">don't have playbooks.</h1>
-      <div class="hero-cols">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Interim &amp; fractional CTO / VP Engineering</p>
+    <h1 class="h1-long">When product and engineering aren’t delivering what the business needs.</h1>
+    <div class="hero-cols">
       <div class="hero-body">
-        <p class="lead-in">I help engineering organizations navigate change without losing their top talent or their momentum. Sometimes that means stepping in as an interim or fractional leader. Other times, coaching the managers who carry it.</p>
-        <p class="situation">AI is changing how engineering teams work faster than organizations can adapt. But the challenges go deeper: unclear accountability, struggling managers, difficult people decisions, delivery that isn't working. I've spent 20+ years building and leading technology organizations, and I help leaders work through problems like these.</p>
-        <a href="https://calendly.com/paulo-andre/30min" class="cta" target="_blank" rel="noopener" data-source="hero">Let's talk →</a>
+        <p class="lead-in">I’m Paulo André, an independent technology executive and executive coach.</p>
+        <p>I help founders and CEOs understand what’s holding their technology organizations back and step in to address it. Sometimes the problem is the technology. Sometimes it’s how the organization works, how it’s led, or what it’s trying to achieve.</p>
+        <p class="credential">20+ years in technology · VP Engineering · CTO</p>
+        <p class="actions"><a class="cta" href="/contact">Discuss your situation →</a> <a class="quiet" href="/coaching">Explore executive coaching</a></p>
       </div>
       <div class="hero-portrait">
-        <img src="images/paulo.jpg" width="900" height="900" alt="Paulo André" class="portrait" fetchpriority="high" decoding="async">
-      </div>
-      </div>
-      <div class="logos">
-        <h2 class="logos-label">I've worked with technology leaders from companies like</h2>
-        <div class="logos-row">
-          <img class="logo" src="images/logos/adobe.svg" alt="Adobe" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/adverity.svg" alt="Adverity" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/amboss.svg" alt="AMBOSS" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/deliveryhero.svg" alt="Delivery Hero" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/enigma.svg" alt="Enigma" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/hotjar.svg" alt="Hotjar" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/spotify.svg" alt="Spotify" loading="lazy" decoding="async">
-          <img class="logo" src="images/logos/todoist.svg" alt="Todoist" loading="lazy" decoding="async">
-        </div>
-        <p class="logos-proof">Around 900 coaching sessions with 85 leaders, 1:1 and across whole leadership teams, from first-time managers to CTOs.</p>
+        <img src="/images/paulo.jpg" width="900" height="900" alt="Paulo André" class="portrait" fetchpriority="high" decoding="async">
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="ways" id="work-together">
-    <div class="wrap">
-      <h2>Three ways to work together</h2>
+<section class="band">
+  <div class="wrap narrow">
+    <p class="eyebrow">Featured case study</p>
+    <h2 class="section-title">Making the product deliver on its promise.</h2>
+    <p>As CTO of Resquared, a B2B SaaS company, I inherited a product that was failing to deliver a fundamental part of its value to customers and an engineering team that was struggling to fix it.</p>
+    <table class="results">
+  <caption class="sr-only">Results before and after</caption>
+  <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Email open rates</th><td>5–10%</td><td>40–50%</td></tr>
+    <tr><th scope="row">Email reply rates</th><td>Near zero</td><td>2–10%</td></tr>
+    <tr><th scope="row">Releases</th><td>Occasional big-bang</td><td>Continuous, roughly 3× as often</td></tr>
+  </tbody>
+</table>
+    <p>We rebuilt critical product infrastructure, changed how the engineering team worked and restored a fundamental part of what customers were paying for.</p>
+    <p><a class="cta" href="/track-record">Read the case study →</a></p>
+  </div>
+</section>
 
-      <div class="modes">
-      <div class="mode" id="with-you">
-        <span class="mode-number" aria-hidden="true">01</span>
-        <h3><span class="sr-only">With you — </span>A coach and advisor for the decisions you can't delegate.</h3>
-        <p>I work one-to-one with product and engineering leaders: managers and directors stepping into bigger roles, and CTOs, VPs and founders dealing with difficult decisions, transitions, people problems and organizational complexity.</p>
-        <p>Sometimes that's coaching. Sometimes it's advice from someone who has sat in the seat. Usually it's some combination of both. <a href="/coaching">How it works</a>.</p>
-        <a href="https://calendly.com/paulo-andre/30min" class="read-link" target="_blank" rel="noopener" data-source="with-you">Let's talk about your situation →</a>
-      </div>
-
-      <div class="mode" id="for-teams">
-        <span class="mode-number" aria-hidden="true">02</span>
-        <h3><span class="sr-only">With your leaders — </span>Build a stronger leadership layer.</h3>
-        <p>For CTOs, VPs and Heads of People who want their managers to grow, I work across the whole leadership layer: new managers who still need the fundamentals, directors making harder calls on people and structure, senior leaders in the middle of ambiguous, high-stakes transitions.</p>
-        <p>Better managers solve more locally. Fewer escalations reach you. More of your time goes to the work only you can do. <a href="/leadership-layer">How it works</a>.</p>
-        <a href="https://calendly.com/paulo-andre/30min" class="read-link" target="_blank" rel="noopener" data-source="leadership-team">Let's talk about your team →</a>
-      </div>
-
-      <div class="mode" id="interim">
-        <span class="mode-number" aria-hidden="true">03</span>
-        <h3><span class="sr-only">Inside the organization — </span>Interim and fractional leadership.</h3>
-        <p>I work with founders, CEOs and technology leaders when the organization itself needs attention: unclear accountability, leadership gaps, a founder bottleneck, delivery that has stopped working.</p>
-        <p>That can mean diagnosing it alongside your leadership team, or stepping in as interim or fractional CTO or VP Engineering. Either way, the goal is to strengthen the system and make myself unnecessary. <a href="/interim-cto">How it works</a>.</p>
-        <a href="https://calendly.com/paulo-andre/30min" class="read-link" target="_blank" rel="noopener" data-source="interim">Let's talk about your organization →</a>
-      </div>
-      </div>
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="section-title">Two practices</h2>
+    <div class="practice">
+      <h3>Interim &amp; Fractional Leadership</h3>
+      <p>When a technology leader leaves, important initiatives stall or product and engineering aren’t meeting the needs of the business, I step in to understand what’s happening and lead the necessary changes.</p>
+      <p><a href="/interim">Explore interim &amp; fractional leadership →</a></p>
     </div>
-  </section>
-
-  <section class="testimonials" id="testimonials">
-    <div class="wrap">
-      <h2>Leaders, in their words</h2>
-
-      <div class="carousel">
-        <div class="carousel-viewport">
-          <div class="carousel-track">
-          <div class="carousel-card is-active">
-            <figure class="testimonial">
-              <blockquote><p>Paulo brought serious experience and raised the bar for our team.</p></blockquote>
-              <div class="testimonial-note">
-                <p class="testimonial-excerpt">We’re running a Leadership Coaching pilot this quarter, and it’s a strong reminder of what a gift a dedicated coach is for any leader. Our goal was simple… <button type="button" class="more" aria-expanded="false" aria-controls="note-vatalidis-1" data-testimonial="vatalidis">Read more</button></p>
-                <div class="testimonial-full" id="note-vatalidis-1" hidden>
-                <p>We’re running a Leadership Coaching pilot this quarter, and it’s a strong reminder of what a gift a dedicated coach is for any leader.</p>
-                <p>Our goal was simple: give every Head at Todoist a space to work on their personal and team goals, while sparking more curiosity about coaching within their own leadership styles.</p>
-                <p>After a decade of running growth and self-development perks, I’ve learned they are almost always the most underutilized benefits a company offers.</p>
-                <p>If you have a development budget and don’t have a dedicated coach, do yourself a favor, use that perk and book a session with Paulo André.</p>
-                <p>Paulo brought serious experience and raised the bar for our team. What stood out most, though, was his ability to uncover core themes while deeply understanding Todoist’s core values and how to elevate our egalitarian culture. That is what meaningful coaching looks like.</p>
-                <p>Whether you’re a leader looking for a coach or a People &amp; Culture lead wanting to level up your team, Paulo André is the person to talk to.</p>
-                <p><button type="button" class="less" aria-controls="note-vatalidis-1">Show less</button></p>
-                </div>
-              </div>
-              <figcaption><strong>Nadia Vatalidis</strong>, Head of People, Todoist</figcaption>
-            </figure>
-          </div>
-          <div class="carousel-card" aria-hidden="true">
-            <figure class="testimonial">
-              <blockquote><p>If you’re a leader who wants to build your own judgment rather than borrow someone else’s, I recommend working with Paulo.</p></blockquote>
-              <div class="testimonial-note">
-                <p class="testimonial-excerpt">I’ve known Paulo for a long time. It started with him coaching managers who reported to me at Hotjar. Over time we connected and became… <button type="button" class="more" aria-expanded="false" aria-controls="note-calleja-1" data-testimonial="calleja">Read more</button></p>
-                <div class="testimonial-full" id="note-calleja-1" hidden>
-                <p>I’ve known Paulo for a long time. It started with him coaching managers who reported to me at Hotjar. Over time we connected and became friends through shared interests and values. I’m now lucky enough to be coached by him myself. That combination is rare! He knows me well enough to see my patterns, and he’s professional enough to do something useful with that knowledge.</p>
-                <p>What sets Paulo apart is that he coaches rather than mentors. Instead of telling you what to do in a given situation, he helps you build the muscle to work it out yourself. He asks the question that makes you look at the situation differently, then gives you something small and concrete to try before the next session. I leave with practical actions, not just advice.</p>
-                <p>He is also candid. Paulo is firmly in my corner, but he will challenge me when I’m holding myself to an outdated idea of what a leader should be, or when my self-expectations are too high. He has a wide view of what I’m capable of, and he pays close attention to the details and to how you describe situations, picking up on a lot of signals between the lines. Often, simply hearing those observations played back to me is an eye-opener that helps me connect the dots.</p>
-                <p>Above all, Paulo is genuinely interested in you as a person, not only in your professional role. He is dedicated to seeing you grow into a better leader and a better human being, and it shows in how he runs his sessions, how he follows up, and how much time he gives.</p>
-                <p>Our conversations leave me clearer, calmer and more honest with myself. If you’re a leader who wants to build your own judgment rather than borrow someone else’s, I recommend working with Paulo.</p>
-                <p><button type="button" class="less" aria-controls="note-calleja-1">Show less</button></p>
-                </div>
-              </div>
-              <figcaption><strong>Clint Calleja</strong>, Senior Director of Engineering, Contentsquare</figcaption>
-            </figure>
-          </div>
-          <div class="carousel-card" aria-hidden="true">
-            <figure class="testimonial">
-              <blockquote><p>His focus is first and foremost on me and my specific situation, and he offers suggestions only where they genuinely apply.</p></blockquote>
-              <div class="testimonial-note">
-                <p class="testimonial-excerpt">I first started working with Paulo when I took on an exciting and complex new project at Spotify, as engineering director for a greenfield, yet-to-be-proven product… <button type="button" class="more" aria-expanded="false" aria-controls="note-vossen-1" data-testimonial="vossen">Read more</button></p>
-                <div class="testimonial-full" id="note-vossen-1" hidden>
-                <p>I first started working with Paulo when I took on an exciting and complex new project at Spotify, as engineering director for a greenfield, yet-to-be-proven product area. Having Paulo by my side during that time was incredibly valuable. From strategic insights and org debugging to navigating complex work relationships, determining personal goals and managing my time and energy more effectively, whatever it was, he helped me grow and significantly sharpen my thinking.</p>
-                <p>Paulo has tremendous knowledge, drawn from both theory and experience, and always has a relevant tool, resource or framework at hand for whatever I’ve thrown at him. Yet he doesn’t lead with it. His focus is first and foremost on me and my specific situation, and he offers suggestions only where they genuinely apply. What stood out most was his pragmatism grounded in strong values, and his systems thinking that always stays human-first. Beyond being deeply enriching, working with him has been an absolute pleasure.</p>
-                <p><button type="button" class="less" aria-controls="note-vossen-1">Show less</button></p>
-                </div>
-              </div>
-              <figcaption><strong>Domenic Vossen</strong>, former Director of Engineering, Spotify</figcaption>
-            </figure>
-          </div>
-          <div class="carousel-card" aria-hidden="true">
-            <figure class="testimonial">
-              <blockquote><p>I chose management, and Paulo guided me through the transition, helping me become the leader I actually wanted to be, not just one shaped by management books.</p></blockquote>
-              <div class="testimonial-note">
-                <p class="testimonial-excerpt">I worked with Paulo during my time at Hotjar, and his coaching was invaluable to my growth as a product leader. Like many people in tech, I’d hit a familiar fork in… <button type="button" class="more" aria-expanded="false" aria-controls="note-rizwan-1" data-testimonial="rizwan">Read more</button></p>
-                <div class="testimonial-full" id="note-rizwan-1" hidden>
-                <p>I worked with Paulo during my time at Hotjar, and his coaching was invaluable to my growth as a product leader. Like many people in tech, I’d hit a familiar fork in the road: remain an individual contributor, or move into management. Rather than pushing me toward one path, Paulo first helped me get clear on my “why” — and with that clarity, I could move forward with real confidence.</p>
-                <p>I chose management, and Paulo guided me through the transition, helping me become the leader I actually wanted to be, not just one shaped by management books.</p>
-                <p>Thanks to his guidance, I grew into an effective leader and was later promoted to Director of Product. I credit Paulo with a lot of that growth.</p>
-                <p><button type="button" class="less" aria-controls="note-rizwan-1">Show less</button></p>
-                </div>
-              </div>
-              <figcaption><strong>Mohammad Rizwan</strong>, former Director of Product, Hotjar / Contentsquare</figcaption>
-            </figure>
-          </div>
-          <div class="carousel-card" aria-hidden="true">
-            <figure class="testimonial">
-              <blockquote><p>He is practical, direct, and very good at asking the questions I had been avoiding.</p></blockquote>
-              <div class="testimonial-note">
-                <p>I worked with Paulo for about a year while Journi’s engineering team was growing past the point where I could lead everyone directly. He helped me figure out what to let go of, define the VP Engineering role we needed, and hand over team lead positions without trying to clone myself.</p>
-              </div>
-              <figcaption><strong>Christian Papauschek</strong>, Co-Founder &amp; CTO, Journi</figcaption>
-            </figure>
-          </div>
-          </div>
-        </div>
-        <div class="carousel-nav">
-          <button type="button" class="carousel-arrow" data-dir="-1" aria-label="Previous testimonial">←</button>
-          <button type="button" class="carousel-arrow" data-dir="1" aria-label="Next testimonial">→</button>
-        </div>
-      </div>
-      <a href="/testimonials" class="read-link">Read them all in full →</a>
+    <div class="practice">
+      <h3>Executive Coaching</h3>
+      <p>I work with technology and product leaders who want to become better at making decisions, leading through others and dealing with the demands of increasingly senior roles.</p>
+      <p>I’ve faced many of these challenges myself as a technology executive.</p>
+      <p><a href="/coaching">Explore executive coaching →</a></p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="writing">
-    <div class="wrap">
-      <h2>The Hagakure</h2>
-      <p>I also write essays about technology, leadership, organizations, and making sense of an increasingly strange industry.</p>
-      <a href="https://hagakure.substack.com/" class="read-link" target="_blank" rel="noopener">Read The Hagakure →</a>
-    </div>
-  </section>
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="section-title">Executive experience</h2>
+    <p class="muted">Operating roles, where I held the job.</p>
+    <ul class="roles">
+  <li><span class="role">Chief Technology Officer</span> <span class="org">Resquared</span> <span class="years">2024–2025</span>
+    <span class="what">Owned product and engineering. See the <a href="/track-record">case study</a>.</span></li>
+  <li><span class="role">Fractional CTO</span> <span class="org">Inflow</span> <span class="years">2022–2023</span>
+    <span class="what">Set up hiring, delivery and tech-debt practices as the company grew.</span></li>
+  <li><span class="role">VP Engineering</span> <span class="org">Sharpist</span> <span class="years">2020–2021</span>
+    <span class="what">Reported to the CEO. Took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery.</span></li>
+  <li><span class="role">VP Engineering, and interim VP Product</span> <span class="org">TourRadar</span> <span class="years">2018–2020</span>
+    <span class="what">Reported to the CEO during a Series C. Doubled engineering to about 50 within a year, tripled deployment frequency and owned a budget of over €1M.</span></li>
+  <li><span class="role">Director of Engineering</span> <span class="org">HelloFresh</span> <span class="years">2015–2018</span>
+    <span class="what">Grew with the company to 200+ engineers and its IPO, from senior engineer to leading about 50 engineers across two tribes.</span></li>
+</ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="section-title">Coaching experience</h2>
+    <p class="muted">Leaders I’ve coached have come from companies like:</p>
+    <div class="logos">
+  <div class="logos-row">
+    <img class="logo" src="/images/logos/adobe.svg" alt="Adobe" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/adverity.svg" alt="Adverity" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/amboss.svg" alt="AMBOSS" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/deliveryhero.svg" alt="Delivery Hero" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/enigma.svg" alt="Enigma" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/hotjar.svg" alt="Hotjar" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/spotify.svg" alt="Spotify" loading="lazy" decoding="async">
+    <img class="logo" src="/images/logos/todoist.svg" alt="Todoist" loading="lazy" decoding="async">
+  </div>
+</div>
+    <p>Since 2021 I’ve run around 900 coaching sessions with 85 leaders across 30 companies, including several years as resident leadership coach at Hotjar. I trained as a coach with the NeuroLeadership Institute.</p>
+    <figure>
+  <blockquote><p>I worked with Paulo for about a year while Journi’s engineering team was growing past the point where I could lead everyone directly. He helped me figure out what to let go of, define the VP Engineering role we needed, and hand over team lead positions without trying to clone myself. He is practical, direct, and very good at asking the questions I had been avoiding.</p></blockquote>
+  <figcaption><strong>Christian Papauschek</strong>, Co-Founder &amp; CTO, Journi</figcaption>
+</figure>
+    <figure>
+  <blockquote><p>I’ve known Paulo for a long time. It started with him coaching managers who reported to me at Hotjar. […] If you’re a leader who wants to build your own judgment rather than borrow someone else’s, I recommend working with Paulo.</p></blockquote>
+  <figcaption><strong>Clint Calleja</strong>, Senior Director of Engineering, Contentsquare</figcaption>
+</figure>
+    <p><a href="/testimonials">Read more from the leaders I’ve coached →</a></p>
+  </div>
+</section>
+
+<section class="band closing">
+  <div class="wrap narrow">
+    <p class="lead-in">If you’re dealing with a technology leadership or execution problem, or would simply like to establish a relationship before the need arises, I’d welcome a conversation.</p>
+    <p><a class="cta" href="/contact">Get in touch →</a></p>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -857,10 +205,38 @@ document.addEventListener('DOMContentLoaded', function () {
       <a href="/contact">Contact</a>
       <a href="/privacy">Privacy</a>
       <a href="https://www.linkedin.com/in/paulorlandre/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://hagakure.substack.com/" target="_blank" rel="noopener">Hagakure</a>
+      <a href="https://hagakure.substack.com/" target="_blank" rel="noopener">The Hagakure</a>
     </span>
   </div>
 </footer>
-
+<script>
+(function () {
+  var themeToggle = document.getElementById('theme-toggle');
+  var themeColorMeta = document.getElementById('theme-color-meta');
+  var THEME_COLORS = { light: '#FFFFFF', dark: '#0F141A' };
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeColorMeta) themeColorMeta.setAttribute('content', THEME_COLORS[theme]);
+    if (themeToggle) themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  }
+  if (window.matchMedia) {
+    var mql = window.matchMedia('(prefers-color-scheme: dark)');
+    var handler = function (e) {
+      try { if (localStorage.getItem('theme')) return; } catch (err) {}
+      applyTheme(e.matches ? 'dark' : 'light');
+    };
+    if (mql.addEventListener) mql.addEventListener('change', handler);
+    else if (mql.addListener) mql.addListener(handler);
+  }
+})();
+</script>
 </body>
 </html>

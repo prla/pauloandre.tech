@@ -1,2 +1,6 @@
-/pt    /  301
-/pt/*  /  301
+/pt                /                         301
+/pt/*              /                         301
+/interim-cto       /interim                  301
+/leadership-layer  /coaching-for-companies   301
+/v2                /                         301
+/v2/*              /:splat                   301
