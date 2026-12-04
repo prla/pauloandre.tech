@@ -136,3 +136,4 @@ footer { flex-shrink: 0; border-top: 1px solid var(--rule); padding-top: 28px; p
 .testimonials-page .testimonial-note p { color: var(--ink-soft); font-size: 17px; margin-bottom: 12px; }
 .testimonials-page figcaption { margin-top: 12px; }
 .hero .eyebrow { margin-bottom: 14px !important; }
+.hero h1.h1-long { max-width: 38ch; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.2; }
