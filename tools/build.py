@@ -265,6 +265,7 @@ def build():
         <img src="/images/paulo.jpg" width="900" height="900" alt="Paulo André" class="portrait" fetchpriority="high" decoding="async">
       </div>
     </div>
+    {LOGOS.replace(' loading="lazy"', '').replace('class="logos"', 'class="logos hero-logos"')}
   </div>
 </section>
 
@@ -307,8 +308,6 @@ def build():
 <section class="band">
   <div class="wrap narrow">
     <h2 class="section-title">Coaching experience</h2>
-    <p class="muted">Leaders I've coached have come from companies like:</p>
-    {LOGOS}
     <p>{CREDENTIAL}</p>
     {T_CHRISTIAN}
     {T_CLINT}
