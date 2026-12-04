@@ -4,3 +4,4 @@
 /leadership-layer  /coaching-for-companies   301
 /v2                /                         301
 /v2/*              /:splat                   301
+/tools/*           /404                      404
