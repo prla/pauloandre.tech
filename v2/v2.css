@@ -125,3 +125,7 @@ footer { flex-shrink: 0; border-top: 1px solid var(--rule); padding-top: 28px; p
 .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .footer-links a { color: var(--ink-soft); }
 .footer-links a:hover { color: var(--ink); }
+
+/* Long headlines: smaller size, wider line, second sentence on its own line in the soft tone */
+.wrap.narrow > h1.h1-long { max-width: 30ch; font-size: clamp(26px, 3vw, 36px); line-height: 1.2; }
+.h1-long .h1-second { display: block; color: var(--ink-soft); margin-top: 0.25em; }
