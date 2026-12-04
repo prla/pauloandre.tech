@@ -265,6 +265,7 @@ def build():
         <img src="/images/paulo.jpg" width="900" height="900" alt="Paulo André" class="portrait" fetchpriority="high" decoding="async">
       </div>
     </div>
+    <p class="logos-label">Worked with leaders from:</p>
     {LOGOS.replace(' loading="lazy"', '').replace('class="logos"', 'class="logos hero-logos"')}
   </div>
 </section>

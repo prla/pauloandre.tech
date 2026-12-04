@@ -102,7 +102,8 @@ main { flex: 1 0 auto; }
 
 /* Logos */
 .logos { margin: 8px 0 26px; }
-.hero-logos { margin: clamp(28px, 4vw, 44px) 0 0; }
+.logos-label { margin: clamp(28px, 4vw, 44px) 0 12px; font-size: 13px; letter-spacing: .02em; opacity: .6; }
+.hero-logos { margin: 0; }
 .logos-row { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(20px, 2.6vw, 34px); }
 .logo { height: 22px; width: auto; display: block; filter: brightness(0) opacity(0.5); }
 .logo[alt="Spotify"], .logo[alt="Hotjar"] { height: 25px; }
