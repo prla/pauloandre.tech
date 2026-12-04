@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<title>Coaching for companies · Paulo André</title>
+<meta name="description" content="Help your technology leaders become better at leading. Coaching for engineering and product managers and directors.">
+<meta name="theme-color" content="#FFFFFF" id="theme-color-meta">
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,600;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/v2/v2.css">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Mi Ri init Vi Gi Rr Wi Ji Bi capture calculateEventProperties tn register register_once register_for_session unregister unregister_for_session an getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync un identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty nn Xi createPersonProfile setInternalOrTestUser sn Hi cn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ki debug Lr rn getPageViewId captureTraceFeedback captureTraceMetric Di".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_jaKpCBZc0Hfd5SuvV7ZowLeI8rGtov27RMoHoUmyZcT', {
+  api_host: 'https://t.pauloandre.tech',
+  ui_host: 'https://eu.posthog.com',
+  defaults: '2026-01-30',
+  person_profiles: 'identified_only',
+  persistence: 'localStorage',
+  autocapture: false,
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href*="calendly.com"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var src = link.dataset.source || 'unknown';
+      posthog.capture('book_call_clicked', { source: src });
+      posthog.capture('outbound_click', { destination: 'calendar', source: src });
+    });
+  });
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap top-bar">
+    <a class="wordmark" href="/v2/">Paulo André</a>
+    <div class="top-bar-right">
+      <nav class="top-nav" aria-label="Main">
+        <a href="/v2/interim">Interim &amp; Fractional</a>
+        <a href="/v2/track-record">Track Record</a>
+        <a href="/v2/coaching" aria-current="page">Executive Coaching</a>
+        <a href="/v2/about">About</a>
+        <a href="/v2/contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap narrow page">
+  <h1>Help your technology leaders become better at leading.</h1>
+  <p class="lede">I work with companies that want their technology and product leaders to make better decisions, take greater ownership and become more effective at leading their teams.</p>
+
+  <h2>When companies bring me in</h2>
+  <ul>
+    <li>Managers and directors are struggling to meet the demands of their roles.</li>
+    <li>Too many decisions escalate to senior executives.</li>
+    <li>Newly appointed leaders need support through their transitions.</li>
+    <li>Experienced individual contributors are learning to lead through others.</li>
+    <li>The business wants to develop existing leaders rather than rely exclusively on external hiring.</li>
+  </ul>
+
+  <h2>How it works</h2>
+  <p>I start by understanding the company’s circumstances and what its executive sponsors want to achieve.</p>
+  <p>I then work individually with the participating leaders on the challenges they encounter in their roles.</p>
+  <p>Individual coaching conversations remain confidential.</p>
+  <p class="muted">Typically several leaders, coached one-to-one twice a month each, over six to twelve months, for a monthly fee.</p>
+
+  <figure>
+  <blockquote><p>I’ve known Paulo for a long time. It started with him coaching managers who reported to me at Hotjar. […] If you’re a leader who wants to build your own judgment rather than borrow someone else’s, I recommend working with Paulo.</p></blockquote>
+  <figcaption><strong>Clint Calleja</strong>, Senior Director of Engineering, Contentsquare</figcaption>
+</figure>
+  <figure>
+  <blockquote><p>I chose management, and Paulo guided me through the transition, helping me become the leader I actually wanted to be, not just one shaped by management books.</p></blockquote>
+  <figcaption><strong>Mohammad Rizwan</strong>, former Director of Product, Hotjar / Contentsquare</figcaption>
+</figure>
+
+  <p><a href="https://calendly.com/paulo-andre/30min" class="cta" target="_blank" rel="noopener" data-source="v2-companies-body">Discuss your leadership team →</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap footer-bar">
+    <span>© 2026 Paulo André</span>
+    <span class="footer-links">
+      <a href="/v2/about">About</a>
+      <a href="/v2/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="https://www.linkedin.com/in/paulorlandre/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://hagakure.substack.com/" target="_blank" rel="noopener">The Hagakure</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var themeToggle = document.getElementById('theme-toggle');
+  var themeColorMeta = document.getElementById('theme-color-meta');
+  var THEME_COLORS = { light: '#FFFFFF', dark: '#0F141A' };
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeColorMeta) themeColorMeta.setAttribute('content', THEME_COLORS[theme]);
+    if (themeToggle) themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  }
+  if (window.matchMedia) {
+    var mql = window.matchMedia('(prefers-color-scheme: dark)');
+    var handler = function (e) {
+      try { if (localStorage.getItem('theme')) return; } catch (err) {}
+      applyTheme(e.matches ? 'dark' : 'light');
+    };
+    if (mql.addEventListener) mql.addEventListener('change', handler);
+    else if (mql.addListener) mql.addListener(handler);
+  }
+})();
+</script>
+</body>
+</html>

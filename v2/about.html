@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<title>About · Paulo André</title>
+<meta name="description" content="Independent technology executive and executive coach based in Berlin.">
+<meta name="theme-color" content="#FFFFFF" id="theme-color-meta">
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = stored === 'light' || stored === 'dark' ? stored : (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,600;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/v2/v2.css">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="Mi Ri init Vi Gi Rr Wi Ji Bi capture calculateEventProperties tn register register_once register_for_session unregister unregister_for_session an getFeatureFlag getFeatureFlagPayload getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey displaySurvey cancelPendingSurvey canRenderSurvey canRenderSurveyAsync un identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset setIdentity clearIdentity get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException addExceptionStep captureLog startExceptionAutocapture stopExceptionAutocapture loadToolbar get_property getSessionProperty nn Xi createPersonProfile setInternalOrTestUser sn Hi cn opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing get_explicit_consent_status is_capturing clear_opt_in_out_capturing Ki debug Lr rn getPageViewId captureTraceFeedback captureTraceMetric Di".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_jaKpCBZc0Hfd5SuvV7ZowLeI8rGtov27RMoHoUmyZcT', {
+  api_host: 'https://t.pauloandre.tech',
+  ui_host: 'https://eu.posthog.com',
+  defaults: '2026-01-30',
+  person_profiles: 'identified_only',
+  persistence: 'localStorage',
+  autocapture: false,
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href*="calendly.com"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var src = link.dataset.source || 'unknown';
+      posthog.capture('book_call_clicked', { source: src });
+      posthog.capture('outbound_click', { destination: 'calendar', source: src });
+    });
+  });
+});
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap top-bar">
+    <a class="wordmark" href="/v2/">Paulo André</a>
+    <div class="top-bar-right">
+      <nav class="top-nav" aria-label="Main">
+        <a href="/v2/interim">Interim &amp; Fractional</a>
+        <a href="/v2/track-record">Track Record</a>
+        <a href="/v2/coaching">Executive Coaching</a>
+        <a href="/v2/about" aria-current="page">About</a>
+        <a href="/v2/contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap narrow page">
+  <h1>About</h1>
+  <p class="lede">I’m an independent technology executive and executive coach based in Berlin.</p>
+  <p>I started my career as a software engineer and spent more than a decade building software before moving into management and eventually executive leadership.</p>
+  <p>I’ve since held roles as VP Engineering, CTO and CPTO, with responsibility for technology organizations at different stages of company growth.</p>
+
+  <h2>Executive experience</h2>
+  <ul class="roles">
+  <li><span class="role">Chief Product &amp; Technology Officer</span> <span class="org">B2B SaaS, sales prospecting (US)</span> <span class="years">2024–2025</span>
+    <span class="what">Owned product and engineering. See the <a href="/v2/track-record">case study</a>.</span></li>
+  <li><span class="role">Fractional CTO</span> <span class="org">Inflow</span> <span class="years">2022–2023</span>
+    <span class="what">Set up hiring, delivery and tech-debt practices as the company grew.</span></li>
+  <li><span class="role">VP Engineering</span> <span class="org">Sharpist</span> <span class="years">2020–2021</span>
+    <span class="what">Reported to the CEO. Took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery.</span></li>
+  <li><span class="role">VP Engineering, and interim VP Product</span> <span class="org">TourRadar</span> <span class="years">2018–2020</span>
+    <span class="what">Reported to the CEO during a Series C. Doubled engineering to about 50 within a year, tripled deployment frequency and owned a budget of over €1M.</span></li>
+  <li><span class="role">Director of Engineering</span> <span class="org">HelloFresh</span> <span class="years">2015–2018</span>
+    <span class="what">Grew with the company to 200+ engineers and its IPO, from senior engineer to leading about 50 engineers across two tribes.</span></li>
+</ul>
+
+  <h2>What connects my two practices</h2>
+  <p>Over the course of my career, I’ve become increasingly interested in why organizations struggle to achieve things that appear straightforward on paper.</p>
+  <p>The answer is rarely just the technology or the competence of individuals. It often lies in how people work together, how decisions are made and what the organization is asking them to achieve.</p>
+  <p>My executive work and coaching practice approach these problems from different directions. One involves changing how organizations work; the other involves helping the people who lead them become better at what they do.</p>
+
+  <h2>Coaching</h2>
+  <p>Since 2021 I’ve run around 900 coaching sessions with 85 leaders across 30 companies, including several years as resident leadership coach at Hotjar. I trained as a coach with the NeuroLeadership Institute. I’ve worked with technology leaders from Adobe, Adverity, AMBOSS, Delivery Hero, Enigma, Hotjar, Spotify and Todoist, among others.</p>
+
+  <h2>How I think</h2>
+  <p>I read widely in systems thinking, complexity science, psychology, neuroscience and business strategy, and I write about technology, leadership and organizations in <a href="https://hagakure.substack.com/" target="_blank" rel="noopener">The Hagakure</a>.</p>
+
+  <p><a class="cta" href="/v2/contact">Get in touch →</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap footer-bar">
+    <span>© 2026 Paulo André</span>
+    <span class="footer-links">
+      <a href="/v2/about">About</a>
+      <a href="/v2/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="https://www.linkedin.com/in/paulorlandre/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://hagakure.substack.com/" target="_blank" rel="noopener">The Hagakure</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var themeToggle = document.getElementById('theme-toggle');
+  var themeColorMeta = document.getElementById('theme-color-meta');
+  var THEME_COLORS = { light: '#FFFFFF', dark: '#0F141A' };
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    if (themeColorMeta) themeColorMeta.setAttribute('content', THEME_COLORS[theme]);
+    if (themeToggle) themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  }
+  if (window.matchMedia) {
+    var mql = window.matchMedia('(prefers-color-scheme: dark)');
+    var handler = function (e) {
+      try { if (localStorage.getItem('theme')) return; } catch (err) {}
+      applyTheme(e.matches ? 'dark' : 'light');
+    };
+    if (mql.addEventListener) mql.addEventListener('change', handler);
+    else if (mql.addListener) mql.addListener(handler);
+  }
+})();
+</script>
+</body>
+</html>
