@@ -204,13 +204,13 @@ CASE_BODY = """<p class="case-meta">Chief Technology Officer, leading product an
 
 EXPERIENCE = """<ul class="roles">
   <li><span class="role">Chief Technology Officer</span> <span class="org">Resquared</span> <span class="years">2024–2025</span>
-    <span class="what">Owned product and engineering. See the <a href="/track-record">case study</a>.</span></li>
+    <span class="what">Owned product and engineering end to end, and set up a product-led growth motion from scratch. See the <a href="/track-record">case study</a>.</span></li>
   <li><span class="role">Fractional CTO</span> <span class="org">Inflow</span> <span class="years">2022–2023</span>
     <span class="what">Set up hiring, delivery and tech-debt practices as the company grew.</span></li>
   <li><span class="role">VP Engineering</span> <span class="org">Sharpist</span> <span class="years">2020–2021</span>
-    <span class="what">Reported to the CEO. Took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery.</span></li>
+    <span class="what">Reported to the CEO as part of the leadership team. Took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery, and built the company's business-intelligence and data infrastructure with Sales.</span></li>
   <li><span class="role">VP Engineering, and interim VP Product</span> <span class="org">TourRadar</span> <span class="years">2018–2020</span>
-    <span class="what">Reported to the CEO during a Series C. Doubled engineering to about 50 within a year, tripled deployment frequency and owned a budget of over €1M.</span></li>
+    <span class="what">Reported to the CEO during a Series C and owned a ~50-person engineering organization and its multi-million-euro budget. Doubled engineering within a year, tripled deployment frequency, and for four months also owned product strategy and prioritization.</span></li>
   <li><span class="role">Director of Engineering</span> <span class="org">HelloFresh</span> <span class="years">2015–2018</span>
     <span class="what">Grew with the company to 200+ engineers and its IPO, from senior engineer to leading about 50 engineers across two tribes.</span></li>
 </ul>"""
@@ -249,15 +249,15 @@ def build():
 
     page("index.html",
          "Paulo André · Independent technology executive · Berlin",
-         "When product and engineering aren't delivering what the business needs. Interim and fractional technology leadership, and executive coaching.",
+         "Engineering is likely your biggest cost. Is it delivering what the business needs? Interim and fractional technology leadership, and executive coaching.",
          None, f"""<section class="hero">
   <div class="wrap">
     <p class="eyebrow">Interim &amp; fractional CTO / VP Engineering</p>
-    <h1 class="h1-long">When product and engineering aren't delivering what the business needs.</h1>
+    <h1 class="h1-long">Engineering is likely your biggest cost. Is it delivering what the business needs?</h1>
     <div class="hero-cols">
       <div class="hero-body">
         <p class="lead-in">I'm Paulo André, an independent technology executive and executive coach.</p>
-        <p>I help founders and CEOs understand what's holding their technology organizations back and step in to address it. Sometimes the problem is the technology. Sometimes it's how the organization works, how it's led, or what it's trying to achieve.</p>
+        <p>I help founders and CEOs connect engineering to the business: what it costs, what it delivers, and whether the team, the budget and the way it works fit what the company needs to achieve. Where they don't, I step in and change it.</p>
         <p class="credential">20+ years in technology · VP Engineering · CTO</p>
         <p class="actions"><a class="cta" href="/contact">Discuss your situation →</a> <a class="quiet" href="/coaching">Explore executive coaching</a></p>
       </div>
@@ -278,6 +278,23 @@ def build():
     {RESULTS}
     <p>We rebuilt critical product infrastructure, changed how the engineering team worked and restored a fundamental part of what customers were paying for.</p>
     <p><a class="cta" href="/track-record">Read the case study →</a></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap narrow">
+    <h2 class="section-title">How I look at engineering</h2>
+    <p>For most technology companies, engineering is the largest line in the budget. I treat it that way.</p>
+    <dl class="situations">
+      <dt>Where the money goes.</dt>
+      <dd>What the team actually spends its time on, and how much of it moves what the business needs this year.</dd>
+      <dt>Whether the shape fits the stage.</dt>
+      <dd>Team size and seniority, build versus buy, in-house versus outside help, for where the company is now and where it's going.</dd>
+      <dt>How work gets done.</dt>
+      <dd>The operating model that decides how quickly and reliably spending turns into something customers pay for.</dd>
+      <dt>What the CEO and the board see.</dt>
+      <dd>Engineering reported in business terms, so decisions about it can be made with confidence.</dd>
+    </dl>
   </div>
 </section>
 

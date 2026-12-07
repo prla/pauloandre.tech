@@ -3,11 +3,11 @@
 // https://acceptmarkdown.com. Keep HOME_MARKDOWN in sync with
 // index.html by hand. There's no build step to generate it.
 
-const HOME_MARKDOWN = `# When product and engineering aren't delivering what the business needs.
+const HOME_MARKDOWN = `# Engineering is likely your biggest cost. Is it delivering what the business needs?
 
 Interim & fractional CTO / VP Engineering. Executive coaching for technology and product leaders.
 
-I'm Paulo André, an independent technology executive and executive coach based in Berlin. I help founders and CEOs understand what's holding their technology organizations back and step in to address it. Sometimes the problem is the technology. Sometimes it's how the organization works, how it's led, or what it's trying to achieve.
+I'm Paulo André, an independent technology executive and executive coach based in Berlin. I help founders and CEOs connect engineering to the business: what it costs, what it delivers, and whether the team, the budget and the way it works fit what the company needs to achieve. Where they don't, I step in and change it.
 
 20+ years in technology · VP Engineering · CTO
 
@@ -27,6 +27,15 @@ As CTO of Resquared, I inherited a product that was failing its customers and an
 
 ## Two practices
 
+## How I look at engineering
+
+For most technology companies, engineering is the largest line in the budget. I treat it that way.
+
+- **Where the money goes.** What the team actually spends its time on, and how much of it moves what the business needs this year.
+- **Whether the shape fits the stage.** Team size and seniority, build versus buy, in-house versus outside help, for where the company is now and where it's going.
+- **How work gets done.** The operating model that decides how quickly and reliably spending turns into something customers pay for.
+- **What the CEO and the board see.** Engineering reported in business terms, so decisions about it can be made with confidence.
+
 ### Interim & Fractional Leadership
 
 When a technology leader leaves, important initiatives stall or product and engineering aren't meeting the needs of the business, I step in to understand what's happening and lead the necessary changes. [More →](https://pauloandre.tech/interim)
@@ -37,10 +46,10 @@ I work with technology and product leaders who want to become better at making d
 
 ## Executive experience
 
-- Chief Technology Officer, Resquared (2024–2025): owned product and engineering.
+- Chief Technology Officer, Resquared (2024–2025): owned product and engineering end to end, set up a product-led growth motion from scratch.
 - Fractional CTO, Inflow (2022–2023): set up hiring, delivery and tech-debt practices as the company grew.
-- VP Engineering, Sharpist (2020–2021): took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery.
-- VP Engineering, and interim VP Product, TourRadar (2018–2020): doubled engineering to about 50 within a year during a Series C, tripled deployment frequency, owned a budget of over €1M.
+- VP Engineering, Sharpist (2020–2021): reported to the CEO; took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery; built the business-intelligence and data infrastructure with Sales.
+- VP Engineering, and interim VP Product, TourRadar (2018–2020): reported to the CEO during a Series C, owned a ~50-person engineering organization and its multi-million-euro budget, doubled engineering within a year, tripled deployment frequency.
 - Director of Engineering, HelloFresh (2015–2018): grew with the company to 200+ engineers and its IPO.
 
 ## Coaching experience
