@@ -168,7 +168,7 @@ RESULTS = """<table class="results">
   <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
   <tbody>
     <tr><th scope="row">Email open rates</th><td>5–10%</td><td>40–50%</td></tr>
-    <tr><th scope="row">Email reply rates</th><td>Near zero</td><td>2–10%</td></tr>
+    <tr><th scope="row">Email reply rates</th><td>Near zero</td><td>2.8–7.8% (best accounts)</td></tr>
     <tr><th scope="row">Releases</th><td>Occasional big-bang</td><td>Continuous, roughly 3× as often</td></tr>
   </tbody>
 </table>"""
@@ -192,7 +192,7 @@ CASE_BODY = """<p class="case-meta">Chief Technology Officer, leading product an
 
 <h2>Results</h2>
 <ul>
-  <li>Open rates went from 5-10% to 40-50%, and reply rates from near zero to 2-10%, at tens of thousands of emails a day.</li>
+  <li>Open rates went from 5-10% to 40-50%, and reply rates from near zero to 2.8-7.8% for our best accounts, at tens of thousands of emails a day.</li>
   <li>Release frequency roughly tripled and cycle time roughly halved, moving from occasional big-bang releases, gated by one person testing by hand, to continuous deployment. Commitments to customers and sales became dates the business could rely on: the stuck feature, the new infrastructure and a full UI redesign all shipped on time and in full.</li>
   <li>People who stayed after I left say the way of working kept running without me.</li>
 </ul>

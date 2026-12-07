@@ -20,7 +20,7 @@ As CTO of Resquared, I inherited a product that was failing its customers and an
 | Metric | Before | After |
 |---|---|---|
 | Email open rates | 5–10% | 40–50% |
-| Email reply rates | Near zero | 2–10% |
+| Email reply rates | Near zero | 2.8–7.8% (best accounts) |
 | Releases | Occasional big-bang | Continuous, roughly 3× as often |
 
 [Read the case study →](https://pauloandre.tech/track-record)
