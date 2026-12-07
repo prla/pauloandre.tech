@@ -248,7 +248,7 @@ def build():
     os.makedirs(OUT, exist_ok=True)
 
     page("index.html",
-         "Paulo André · Independent technology executive · Berlin",
+         "Fractional &amp; Interim CTO / VP Engineering in Berlin · Paulo André",
          "Engineering is likely your biggest cost. Is it delivering what the business needs? Interim and fractional technology leadership, and executive coaching.",
          None, f"""<section class="hero">
   <div class="wrap">
@@ -341,9 +341,10 @@ def build():
 </section>""")
 
     page("interim.html",
-         "Interim &amp; fractional technology leadership · Paulo André",
+         "Fractional and interim CTO or VP of Engineering · Paulo André",
          "Find out why product and engineering aren't delivering what the business needs. Then do something about it. Interim and fractional CTO or VP Engineering.",
          "interim", f"""<div class="wrap narrow page">
+  <p class="eyebrow">Fractional &amp; interim CTO / VP of Engineering</p>
   <h1 class="h1-long">Find out why product and engineering aren't delivering what the business needs. <span class="h1-second">Then do something about it.</span></h1>
   <p class="lede">The obvious explanation isn't always the right one. More engineers, better technology or tighter deadlines won't necessarily solve the problem.</p>
   <p>I step in as an interim or fractional technology executive to understand what's happening, determine what needs to change and take responsibility for making it happen.</p>
