@@ -274,7 +274,7 @@ def build():
   <div class="wrap narrow">
     <p class="eyebrow">Featured case study</p>
     <h2 class="section-title">Making the product deliver on its promise.</h2>
-    <p>As CTO of Resquared, a B2B SaaS company, I inherited a product that was failing to deliver a fundamental part of its value to customers and an engineering team that was struggling to fix it.</p>
+    <p>As CTO of Resquared, I inherited a product that was failing its customers and an engineering team that was struggling to fix it. Resquared is a B2B SaaS prospecting platform: its customers use it to send cold email to local businesses, so their value runs through one chain, emails delivered, opened, replied to, turned into leads. The numbers below are our customers’ campaigns, and the chain was breaking at the first link.</p>
     {RESULTS}
     <p>We rebuilt critical product infrastructure, changed how the engineering team worked and restored a fundamental part of what customers were paying for.</p>
     <p><a class="cta" href="/track-record">Read the case study →</a></p>

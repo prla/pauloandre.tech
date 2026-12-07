@@ -15,7 +15,7 @@ I'm Paulo André, an independent technology executive and executive coach based 
 
 ## Featured case study: making the product deliver on its promise
 
-As CTO of Resquared, a B2B SaaS company, I inherited a product that was failing to deliver a fundamental part of its value to customers and an engineering team that was struggling to fix it.
+As CTO of Resquared, I inherited a product that was failing its customers and an engineering team that was struggling to fix it. Resquared is a B2B SaaS prospecting platform: its customers use it to send cold email to local businesses, so their value runs through one chain, emails delivered, opened, replied to, turned into leads. The numbers below are our customers' campaigns, and the chain was breaking at the first link.
 
 | Metric | Before | After |
 |---|---|---|
