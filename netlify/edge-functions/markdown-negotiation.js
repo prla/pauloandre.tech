@@ -16,8 +16,8 @@ I ask, I listen, and we cut through the noise until you see it clearly and know 
 I've done the job too. Engineer, VP, CTO.
 When something I've been through can help, I share it.
 
-[More than a hundred people](https://pauloandre.tech/testimonials) so far, at places like Spotify, Adobe, Hotjar and Todoist.
-More than a thousand conversations.
+[More than a hundred people](https://pauloandre.tech/testimonials) so far. More than a thousand conversations.
+At places like Spotify, Adobe, Hotjar and Todoist.
 
 If that sounds useful, let's [get on a call](https://cal.com/paulo-andre/intro) or [write to me](mailto:paulo@pauloandre.tech).
 

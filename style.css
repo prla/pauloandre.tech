@@ -10,5 +10,7 @@ p { margin: 0 0 1.7em; }
 a { color: inherit; text-underline-offset: 4px; }
 a:hover { text-decoration-thickness: 2px; }
 footer { margin-top: 5em; color: var(--soft); }
-@media (max-width: 600px) { body { font-size: 15px; } main { padding-top: 10vh; margin-left: 0; } h1 { margin-bottom: 3em; } br { display: none; } }
+@media (max-width: 600px) { body { font-size: 15px; } main { padding-top: 10vh; margin-left: 0; } h1 { margin-bottom: 3em; } br:not(.keep) { display: none; } }
 .who { color: var(--soft); margin: -1.1em 0 3.4em; }
+.ast { color: var(--soft); font-size: .8em; line-height: 0; position: relative; top: -.4em; }
+.note { color: var(--soft); font-size: .8em; margin-top: -1.3em; margin-bottom: 2.1em; }
