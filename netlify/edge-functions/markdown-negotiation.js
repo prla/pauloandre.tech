@@ -3,62 +3,25 @@
 // https://acceptmarkdown.com. Keep HOME_MARKDOWN in sync with
 // index.html by hand. There's no build step to generate it.
 
-const HOME_MARKDOWN = `# Engineering is likely your biggest cost. Is it delivering what the business needs?
+const HOME_MARKDOWN = `# Paulo André
 
-Interim & fractional CTO / VP Engineering. Executive coaching for technology and product leaders.
+I coach people who lead engineering and product teams.
 
-I'm Paulo André, an independent technology executive and executive coach based in Berlin. I help founders and CEOs connect engineering to the business: what it costs, what it delivers, and whether the team, the budget and the way it works fit what the company needs to achieve. Where they don't, I step in and change it.
+You can have all the AI in the world.
+It won't make you any better at leading.
 
-20+ years in technology · VP Engineering · CTO
+We talk, one to one, about whatever is hardest right now.
+I ask, I listen, and we cut through the noise until you see it clearly and know what you'll do about it.
 
-[Discuss your situation →](https://pauloandre.tech/contact)
+I've done the job too. Engineer, VP, CTO.
+When something I've been through can help, I share it.
 
-## Featured case study: making the product deliver on its promise
+[More than a hundred people](https://pauloandre.tech/testimonials) so far, at places like Spotify, Adobe, Hotjar and Todoist.
+More than a thousand conversations.
 
-As CTO of Resquared, I inherited a product that was failing its customers and an engineering team that was struggling to fix it. Resquared is a B2B SaaS prospecting platform: its customers use it to send cold email to local businesses, so their value runs through one chain, emails delivered, opened, replied to, turned into leads. The numbers below are our customers' campaigns, and the chain was breaking at the first link.
+If that sounds useful, let's [get on a call](https://cal.com/paulo-andre/intro) or [write to me](mailto:paulo@pauloandre.tech).
 
-| Metric | Before | After |
-|---|---|---|
-| Email open rates | 5–10% | 40–50% |
-| Email reply rates | Near zero | 2.8–7.8% (best accounts) |
-| Releases | Occasional big-bang | Continuous, roughly 3× as often |
-
-[Read the case study →](https://pauloandre.tech/track-record)
-
-## Two practices
-
-## How I look at engineering
-
-For most technology companies, engineering is the largest line in the budget. I treat it that way.
-
-- **Where the money goes.** What the team actually spends its time on, and how much of it moves what the business needs this year.
-- **Whether the shape fits the stage.** Team size and seniority, build versus buy, in-house versus outside help, for where the company is now and where it's going.
-- **How work gets done.** The operating model that decides how quickly and reliably spending turns into something customers pay for.
-- **What the CEO and the board see.** Engineering reported in business terms, so decisions about it can be made with confidence.
-
-### Interim & Fractional Leadership
-
-When a technology leader leaves, important initiatives stall or product and engineering aren't meeting the needs of the business, I step in to understand what's happening and lead the necessary changes. [More →](https://pauloandre.tech/interim)
-
-### Executive Coaching
-
-I work with technology and product leaders who want to become better at making decisions, leading through others and dealing with the demands of increasingly senior roles. [More →](https://pauloandre.tech/coaching)
-
-## Executive experience
-
-- Chief Technology Officer, Resquared (2024–2025): owned product and engineering end to end, set up a product-led growth motion from scratch.
-- Fractional CTO, Inflow (2022–2023): set up hiring, delivery and tech-debt practices as the company grew.
-- VP Engineering, Sharpist (2020–2021): reported to the CEO; took a team of seven from releasing every few months to bi-weekly mobile releases and continuous backend delivery; built the business-intelligence and data infrastructure with Sales.
-- VP Engineering, and interim VP Product, TourRadar (2018–2020): reported to the CEO during a Series C, owned a ~50-person engineering organization and its multi-million-euro budget, doubled engineering within a year, tripled deployment frequency.
-- Director of Engineering, HelloFresh (2015–2018): grew with the company to 200+ engineers and its IPO.
-
-## Coaching experience
-
-Since 2021, around 900 coaching sessions with 85 leaders across 30 companies, including several years as resident leadership coach at Hotjar. Trained with the NeuroLeadership Institute. [Testimonials →](https://pauloandre.tech/testimonials)
-
-## Contact
-
-paulo@pauloandre.tech · [LinkedIn](https://www.linkedin.com/in/paulorlandre/) · [Book a call](https://calendly.com/paulo-andre/30min)
+Berlin · [LinkedIn](https://www.linkedin.com/in/paulorlandre/) · [Substack](https://hagakure.substack.com)
 `;
 
 const NOT_FOUND_MARKDOWN = `# 404: Not found

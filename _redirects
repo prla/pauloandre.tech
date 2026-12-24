@@ -1,7 +1,16 @@
-/pt                /                         301
-/pt/*              /                         301
-/interim-cto       /interim                  301
-/leadership-layer  /coaching-for-companies   301
-/v2                /                         301
-/v2/*              /:splat                   301
-/tools/*           /404                      404
+# Deep links to the previous site keep working (2026-12-24)
+/about                   /old-20261224/about                   302
+/coaching                /old-20261224/coaching                302
+/coaching-for-companies  /old-20261224/coaching-for-companies  302
+/contact                 /old-20261224/contact                 302
+/interim                 /old-20261224/interim                 302
+/privacy                 /old-20261224/privacy                 302
+/track-record            /old-20261224/track-record            302
+/interim-cto             /old-20261224/interim                 302
+/leadership-layer        /old-20261224/coaching-for-companies  302
+/images/*                /old-20261224/images/:splat           302
+/old-20261224/tools/*   /404   404!
+/pt                      /                            301
+/pt/*                    /                            301
+/v2                      /                            301
+/v2/*                    /:splat                      301

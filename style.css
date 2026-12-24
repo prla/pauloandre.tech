@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --bg: #fbfaf7; --ink: #1c1b19; --soft: #6b6862; }
+@media (prefers-color-scheme: dark) { :root { --bg: #151513; --ink: #e6e3dc; --soft: #96928a; } }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.7 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+main { max-width: 68ch; padding: 18vh 24px 12vh; margin-left: clamp(0px, 14vw, 220px); }
+h1 { font: inherit; margin: 0 0 4em; }
+p { margin: 0 0 1.7em; }
+a { color: inherit; text-underline-offset: 4px; }
+a:hover { text-decoration-thickness: 2px; }
+footer { margin-top: 5em; color: var(--soft); }
+@media (max-width: 600px) { body { font-size: 15px; } main { padding-top: 10vh; margin-left: 0; } h1 { margin-bottom: 3em; } br { display: none; } }
+.who { color: var(--soft); margin: -1.1em 0 3.4em; }
