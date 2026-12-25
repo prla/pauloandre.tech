@@ -16,9 +16,9 @@ footer { margin-top: 5em; color: var(--soft); }
 .note { color: var(--soft); font-size: .8em; }
 /* Home on phones: the whole page fits one screen, no scrolling */
 @media (max-width: 600px) {
-  .home { line-height: 1.5; }
+  .home { font-size: 14px; line-height: 1.5; }
   .home main { padding: 3.5svh 24px 2svh; }
-  .home h1 { margin-bottom: 3.5svh; }
+  .home h1 { margin-bottom: 7svh; }
   .home p { margin-bottom: 2.2svh; }
   .home footer { margin-top: 3svh; }
 }
